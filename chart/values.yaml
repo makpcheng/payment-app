@@ -1,0 +1,8 @@
+replicaCount: 1
+image:
+  repository: versifinian1/payment-app
+  tag: latest
+  pullPolicy: IfNotPresent
+service:
+  type: ClusterIP
+  port: 80

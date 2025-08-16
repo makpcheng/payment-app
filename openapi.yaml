@@ -1,0 +1,31 @@
+openapi: 3.0.0
+info:
+  title: Simple Payment API
+  version: 1.0.0
+paths:
+  /payment:
+    post:
+      summary: Process a payment
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                cardNumber:
+                  type: string
+                expirationDate:
+                  type: string
+                cvv:
+                  type: string
+      responses:
+        '200':
+          description: Payment successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  transactionId:
+                    type: string
